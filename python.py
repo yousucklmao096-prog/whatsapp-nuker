@@ -11,4 +11,4 @@ print("---------------------------")
 choice = input("what do you wanna spam?")
 time.sleep(4)
 while True:
-    pyautogui.Write(choice)
+    pyautogui.write(choice)
